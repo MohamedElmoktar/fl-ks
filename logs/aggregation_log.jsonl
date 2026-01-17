@@ -1,0 +1,301 @@
+{"round": 1, "timestamp": "2026-01-17T07:54:53.993385", "weighted_loss": 0.6863261674991121, "total_samples": 64, "participating_nodes": [1, 2], "weights_norm": 0.008234513519362947}
+{"round": 2, "timestamp": "2026-01-17T07:55:04.007899", "weighted_loss": 0.6835262382675387, "total_samples": 192, "participating_nodes": [1, 2], "weights_norm": 0.008131643003264622}
+{"round": 3, "timestamp": "2026-01-17T07:55:14.213386", "weighted_loss": 0.683940648686489, "total_samples": 256, "participating_nodes": [1, 2], "weights_norm": 0.008131643003264622}
+{"round": 4, "timestamp": "2026-01-17T07:55:24.222707", "weighted_loss": 0.6826153732555836, "total_samples": 384, "participating_nodes": [1, 2], "weights_norm": 0.008330058251988418}
+{"round": 5, "timestamp": "2026-01-17T07:55:34.256829", "weighted_loss": 0.6824586457840618, "total_samples": 448, "participating_nodes": [1, 2], "weights_norm": 0.008330058251988418}
+{"round": 6, "timestamp": "2026-01-17T07:55:44.283462", "weighted_loss": 0.6816763177362977, "total_samples": 576, "participating_nodes": [1, 2], "weights_norm": 0.00959572292667612}
+{"round": 7, "timestamp": "2026-01-17T07:55:54.309447", "weighted_loss": 0.68191226137106, "total_samples": 640, "participating_nodes": [1, 2], "weights_norm": 0.00959572292667612}
+{"round": 8, "timestamp": "2026-01-17T07:56:04.315799", "weighted_loss": 0.6805514098406178, "total_samples": 768, "participating_nodes": [1, 2], "weights_norm": 0.009980535497087191}
+{"round": 1, "timestamp": "2026-01-17T11:11:39.449190", "weighted_loss": 0.6796092643178616, "total_samples": 55, "participating_nodes": [2, 1], "weights_norm": 0.014459764277170077}
+{"round": 2, "timestamp": "2026-01-17T11:12:09.461095", "weighted_loss": 0.6685412334280305, "total_samples": 173, "participating_nodes": [2, 1], "weights_norm": 0.023796090446797355}
+{"round": 3, "timestamp": "2026-01-17T11:12:39.488082", "weighted_loss": 0.6548066731058408, "total_samples": 291, "participating_nodes": [2, 1], "weights_norm": 0.03941514018392386}
+{"round": 4, "timestamp": "2026-01-17T11:13:09.508323", "weighted_loss": 0.6446363096158597, "total_samples": 409, "participating_nodes": [2, 1], "weights_norm": 0.05339425161580415}
+{"round": 5, "timestamp": "2026-01-17T11:13:39.552794", "weighted_loss": 0.6339828162406226, "total_samples": 527, "participating_nodes": [2, 1], "weights_norm": 0.06556616373643043}
+{"round": 6, "timestamp": "2026-01-17T11:14:09.553702", "weighted_loss": 0.625702196787904, "total_samples": 645, "participating_nodes": [2, 1], "weights_norm": 0.08039479776837032}
+{"round": 7, "timestamp": "2026-01-17T11:14:39.592324", "weighted_loss": 0.6112408798863763, "total_samples": 765, "participating_nodes": [2, 1], "weights_norm": 0.09247809464463616}
+{"round": 8, "timestamp": "2026-01-17T11:15:09.591134", "weighted_loss": 0.6000465909651232, "total_samples": 883, "participating_nodes": [2, 1], "weights_norm": 0.10970787945247393}
+{"round": 9, "timestamp": "2026-01-17T11:15:39.623077", "weighted_loss": 0.593948363151894, "total_samples": 1001, "participating_nodes": [2, 1], "weights_norm": 0.12322087985132292}
+{"round": 10, "timestamp": "2026-01-17T11:16:09.641145", "weighted_loss": 0.5798822416268361, "total_samples": 1119, "participating_nodes": [2, 1], "weights_norm": 0.13653494887073722}
+{"round": 11, "timestamp": "2026-01-17T11:16:39.687821", "weighted_loss": 0.5724268610121203, "total_samples": 1237, "participating_nodes": [2, 1], "weights_norm": 0.14714086524664816}
+{"round": 12, "timestamp": "2026-01-17T11:17:09.713491", "weighted_loss": 0.569589245578692, "total_samples": 1355, "participating_nodes": [2, 1], "weights_norm": 0.15765716660073012}
+{"round": 13, "timestamp": "2026-01-17T11:17:39.753921", "weighted_loss": 0.5491383484807089, "total_samples": 1473, "participating_nodes": [2, 1], "weights_norm": 0.17353585321558557}
+{"round": 14, "timestamp": "2026-01-17T11:18:09.763077", "weighted_loss": 0.540273062596709, "total_samples": 1591, "participating_nodes": [2, 1], "weights_norm": 0.18567710045387914}
+{"round": 15, "timestamp": "2026-01-17T11:18:39.787170", "weighted_loss": 0.543917255551619, "total_samples": 1709, "participating_nodes": [2, 1], "weights_norm": 0.19927604249447278}
+{"round": 16, "timestamp": "2026-01-17T11:19:09.818296", "weighted_loss": 0.5161283534868362, "total_samples": 1829, "participating_nodes": [2, 1], "weights_norm": 0.21159817423367552}
+{"round": 17, "timestamp": "2026-01-17T11:19:39.834978", "weighted_loss": 0.5196012364973515, "total_samples": 1947, "participating_nodes": [2, 1], "weights_norm": 0.22170163965810985}
+{"round": 18, "timestamp": "2026-01-17T11:20:09.857912", "weighted_loss": 0.5136291044870873, "total_samples": 2063, "participating_nodes": [2, 1], "weights_norm": 0.23221616069891746}
+{"round": 19, "timestamp": "2026-01-17T11:20:39.902287", "weighted_loss": 0.50525964694904, "total_samples": 2181, "participating_nodes": [2, 1], "weights_norm": 0.2424819909412066}
+{"round": 20, "timestamp": "2026-01-17T11:25:25.524948", "weighted_loss": 0.4884657844562341, "total_samples": 2316, "participating_nodes": [1, 2], "weights_norm": 0.25774491788948606}
+{"round": 21, "timestamp": "2026-01-17T11:25:55.542793", "weighted_loss": 0.4900407306422945, "total_samples": 2434, "participating_nodes": [1, 2], "weights_norm": 0.2692404809860162}
+{"round": 22, "timestamp": "2026-01-17T11:26:25.591196", "weighted_loss": 0.4704643201184339, "total_samples": 2543, "participating_nodes": [1, 2], "weights_norm": 0.28296411471640853}
+{"round": 23, "timestamp": "2026-01-17T11:26:55.641332", "weighted_loss": 0.47929115076877304, "total_samples": 2681, "participating_nodes": [2, 1], "weights_norm": 0.2941846952258668}
+{"round": 1, "timestamp": "2026-01-17T11:27:19.755533", "weighted_loss": 0.45759981354898926, "total_samples": 1389, "participating_nodes": [2], "weights_norm": 0.3017511516849818}
+{"round": 24, "timestamp": "2026-01-17T11:27:25.658509", "weighted_loss": 0.45421952379298275, "total_samples": 1410, "participating_nodes": [1], "weights_norm": 0.3058642805457411}
+{"round": 2, "timestamp": "2026-01-17T11:27:50.401380", "weighted_loss": 0.686242548523354, "total_samples": 6, "participating_nodes": [2], "weights_norm": 0.020667147722686754}
+{"round": 25, "timestamp": "2026-01-17T11:27:55.676516", "weighted_loss": 0.6850241445257382, "total_samples": 1459, "participating_nodes": [1], "weights_norm": 0.02278867231887401}
+{"round": 3, "timestamp": "2026-01-17T11:28:20.417644", "weighted_loss": 0.6762900736342712, "total_samples": 65, "participating_nodes": [2], "weights_norm": 0.029063181813122792}
+{"round": 26, "timestamp": "2026-01-17T11:28:25.704212", "weighted_loss": 0.6736125618723001, "total_samples": 1528, "participating_nodes": [1], "weights_norm": 0.029745945646904998}
+{"round": 4, "timestamp": "2026-01-17T11:28:50.455461", "weighted_loss": 0.6626118747270373, "total_samples": 124, "participating_nodes": [2], "weights_norm": 0.048570974916911924}
+{"round": 27, "timestamp": "2026-01-17T11:28:55.726249", "weighted_loss": 0.6493445362685593, "total_samples": 1577, "participating_nodes": [1], "weights_norm": 0.053469559332919386}
+{"round": 5, "timestamp": "2026-01-17T11:29:20.522805", "weighted_loss": 0.6480795436321366, "total_samples": 183, "participating_nodes": [2], "weights_norm": 0.064788081395625}
+{"round": 28, "timestamp": "2026-01-17T11:29:25.759906", "weighted_loss": 0.6362440136449472, "total_samples": 1646, "participating_nodes": [1], "weights_norm": 0.06950438195727676}
+{"round": 6, "timestamp": "2026-01-17T11:29:51.495167", "weighted_loss": 0.6360865399753237, "total_samples": 242, "participating_nodes": [2], "weights_norm": 0.07867074337733075}
+{"round": 29, "timestamp": "2026-01-17T11:29:55.852465", "weighted_loss": 0.6322877590517898, "total_samples": 1705, "participating_nodes": [1], "weights_norm": 0.07980951346753849}
+{"round": 7, "timestamp": "2026-01-17T11:30:21.520632", "weighted_loss": 0.6199105385630592, "total_samples": 301, "participating_nodes": [2], "weights_norm": 0.08924039018779178}
+{"round": 30, "timestamp": "2026-01-17T11:30:25.827735", "weighted_loss": 0.6174540165624912, "total_samples": 1765, "participating_nodes": [1], "weights_norm": 0.09191674126615403}
+{"round": 8, "timestamp": "2026-01-17T11:30:51.538974", "weighted_loss": 0.6073690710817138, "total_samples": 360, "participating_nodes": [2], "weights_norm": 0.10662054997107177}
+{"round": 31, "timestamp": "2026-01-17T11:30:55.866156", "weighted_loss": 0.6102745156206575, "total_samples": 1863, "participating_nodes": [1], "weights_norm": 0.10662054997107177}
+{"round": 9, "timestamp": "2026-01-17T11:31:21.555750", "weighted_loss": 0.603448179569547, "total_samples": 461, "participating_nodes": [2], "weights_norm": 0.12259904966034153}
+{"round": 32, "timestamp": "2026-01-17T11:31:25.867408", "weighted_loss": 0.5874685176142913, "total_samples": 2001, "participating_nodes": [1], "weights_norm": 0.1268837500650664}
+{"round": 10, "timestamp": "2026-01-17T11:31:51.580951", "weighted_loss": 0.5767094436264346, "total_samples": 579, "participating_nodes": [2], "weights_norm": 0.14058853420332929}
+{"round": 33, "timestamp": "2026-01-17T11:31:55.891780", "weighted_loss": 0.5842894360002482, "total_samples": 2119, "participating_nodes": [1], "weights_norm": 0.14313013211529}
+{"round": 11, "timestamp": "2026-01-17T11:32:21.608249", "weighted_loss": 0.573561089508902, "total_samples": 697, "participating_nodes": [2], "weights_norm": 0.15275633689816395}
+{"round": 34, "timestamp": "2026-01-17T11:32:25.912562", "weighted_loss": 0.5690060353276098, "total_samples": 2217, "participating_nodes": [1], "weights_norm": 0.15275633689816395}
+{"round": 12, "timestamp": "2026-01-17T11:32:51.629020", "weighted_loss": 0.5766011267992016, "total_samples": 815, "participating_nodes": [2], "weights_norm": 0.1628097286952136}
+{"round": 35, "timestamp": "2026-01-17T11:32:55.934882", "weighted_loss": 0.5752120112302517, "total_samples": 2335, "participating_nodes": [1], "weights_norm": 0.1628097286952136}
+{"round": 13, "timestamp": "2026-01-17T11:33:21.758114", "weighted_loss": 0.552939291460242, "total_samples": 933, "participating_nodes": [2], "weights_norm": 0.17950742929083002}
+{"round": 36, "timestamp": "2026-01-17T11:33:25.961838", "weighted_loss": 0.5561970373594436, "total_samples": 2473, "participating_nodes": [1], "weights_norm": 0.18188429700107106}
+{"round": 14, "timestamp": "2026-01-17T11:33:52.678506", "weighted_loss": 0.5476682087412009, "total_samples": 1051, "participating_nodes": [2], "weights_norm": 0.1905175923776323}
+{"round": 37, "timestamp": "2026-01-17T11:33:55.980677", "weighted_loss": 0.5540138102276463, "total_samples": 2591, "participating_nodes": [1], "weights_norm": 0.19206751350978404}
+{"round": 15, "timestamp": "2026-01-17T11:34:22.703676", "weighted_loss": 0.543665940213549, "total_samples": 1169, "participating_nodes": [2], "weights_norm": 0.20289552296100455}
+{"round": 38, "timestamp": "2026-01-17T11:34:26.002754", "weighted_loss": 0.5446931586739895, "total_samples": 2709, "participating_nodes": [1], "weights_norm": 0.20500864959699727}
+{"round": 16, "timestamp": "2026-01-17T11:34:52.728415", "weighted_loss": 0.5362519820763524, "total_samples": 1287, "participating_nodes": [2], "weights_norm": 0.213594830001092}
+{"round": 39, "timestamp": "2026-01-17T11:34:56.037138", "weighted_loss": 0.5378102741607524, "total_samples": 2827, "participating_nodes": [1], "weights_norm": 0.21511831466522638}
+{"round": 17, "timestamp": "2026-01-17T11:35:22.753093", "weighted_loss": 0.5230044440812603, "total_samples": 1405, "participating_nodes": [2], "weights_norm": 0.22329207375518353}
+{"round": 40, "timestamp": "2026-01-17T11:35:26.060020", "weighted_loss": 0.5012266697703687, "total_samples": 2945, "participating_nodes": [1], "weights_norm": 0.22811551400247243}
+{"round": 18, "timestamp": "2026-01-17T11:35:52.773877", "weighted_loss": 0.5226320340482852, "total_samples": 1524, "participating_nodes": [2], "weights_norm": 0.23555731915066638}
+{"round": 41, "timestamp": "2026-01-17T11:35:56.088918", "weighted_loss": 0.5271323282630253, "total_samples": 3063, "participating_nodes": [1], "weights_norm": 0.2363546580460796}
+{"round": 19, "timestamp": "2026-01-17T11:36:22.800631", "weighted_loss": 0.5114155338916448, "total_samples": 1643, "participating_nodes": [2], "weights_norm": 0.2447582399067183}
+{"round": 42, "timestamp": "2026-01-17T11:36:26.206846", "weighted_loss": 0.48343739104767397, "total_samples": 1725, "participating_nodes": [1], "weights_norm": 0.2763290522364037}
+{"round": 20, "timestamp": "2026-01-17T11:36:52.828437", "weighted_loss": 0.4830526378139801, "total_samples": 1761, "participating_nodes": [2], "weights_norm": 0.28383696564150973}
+{"round": 43, "timestamp": "2026-01-17T11:36:56.211798", "weighted_loss": 0.48252018532632174, "total_samples": 1843, "participating_nodes": [1], "weights_norm": 0.28833010312735907}
+{"round": 21, "timestamp": "2026-01-17T11:37:22.845578", "weighted_loss": 0.46534734609711287, "total_samples": 1879, "participating_nodes": [2], "weights_norm": 0.29753332938958604}
+{"round": 44, "timestamp": "2026-01-17T11:37:26.245467", "weighted_loss": 0.4746033366303381, "total_samples": 1961, "participating_nodes": [1], "weights_norm": 0.29746178581227206}
+{"round": 22, "timestamp": "2026-01-17T11:37:52.879618", "weighted_loss": 0.46936554534209185, "total_samples": 1997, "participating_nodes": [2], "weights_norm": 0.3067666418157558}
+{"round": 45, "timestamp": "2026-01-17T11:37:56.272903", "weighted_loss": 0.4690463151775666, "total_samples": 2079, "participating_nodes": [1], "weights_norm": 0.30772283693603764}
+{"round": 23, "timestamp": "2026-01-17T11:38:22.907771", "weighted_loss": 0.4596877138254959, "total_samples": 2115, "participating_nodes": [2], "weights_norm": 0.3128699135737821}
+{"round": 46, "timestamp": "2026-01-17T11:38:26.311197", "weighted_loss": 0.45138052242930515, "total_samples": 2198, "participating_nodes": [1], "weights_norm": 0.3206320842038662}
+{"round": 24, "timestamp": "2026-01-17T11:38:52.921019", "weighted_loss": 0.4458605102098374, "total_samples": 2233, "participating_nodes": [2], "weights_norm": 0.33023194001262934}
+{"round": 47, "timestamp": "2026-01-17T11:38:56.338029", "weighted_loss": 0.4487659611945517, "total_samples": 2316, "participating_nodes": [1], "weights_norm": 0.3338230549160915}
+{"round": 25, "timestamp": "2026-01-17T11:39:22.951933", "weighted_loss": 0.4352839575369852, "total_samples": 2352, "participating_nodes": [2], "weights_norm": 0.3427948677778204}
+{"round": 48, "timestamp": "2026-01-17T11:39:26.355423", "weighted_loss": 0.44771998389044265, "total_samples": 2434, "participating_nodes": [1], "weights_norm": 0.3428878400128599}
+{"round": 26, "timestamp": "2026-01-17T11:39:52.967749", "weighted_loss": 0.43252062500073774, "total_samples": 2470, "participating_nodes": [2], "weights_norm": 0.34994915363610396}
+{"round": 49, "timestamp": "2026-01-17T11:39:56.384069", "weighted_loss": 0.4204130006518349, "total_samples": 2552, "participating_nodes": [1], "weights_norm": 0.35208712262320785}
+{"round": 27, "timestamp": "2026-01-17T11:40:22.987106", "weighted_loss": 0.43261682040444277, "total_samples": 2589, "participating_nodes": [2], "weights_norm": 0.3561972521296175}
+{"round": 50, "timestamp": "2026-01-17T11:40:26.400782", "weighted_loss": 0.4359019851320608, "total_samples": 2671, "participating_nodes": [1], "weights_norm": 0.36172145821598184}
+{"round": 28, "timestamp": "2026-01-17T11:40:53.012219", "weighted_loss": 0.4201084495352426, "total_samples": 2707, "participating_nodes": [2], "weights_norm": 0.3669980458310653}
+{"round": 51, "timestamp": "2026-01-17T11:40:56.423812", "weighted_loss": 0.4100344916574524, "total_samples": 2789, "participating_nodes": [1], "weights_norm": 0.37328220790257005}
+{"round": 29, "timestamp": "2026-01-17T11:41:23.054938", "weighted_loss": 0.39830044456411445, "total_samples": 2825, "participating_nodes": [2], "weights_norm": 0.38104260834705905}
+{"round": 52, "timestamp": "2026-01-17T11:41:26.458400", "weighted_loss": 0.41795548109515934, "total_samples": 2907, "participating_nodes": [1], "weights_norm": 0.3811546343131079}
+{"round": 30, "timestamp": "2026-01-17T11:41:53.099914", "weighted_loss": 0.41060153219635337, "total_samples": 2943, "participating_nodes": [2], "weights_norm": 0.38960008301700066}
+{"round": 53, "timestamp": "2026-01-17T11:41:56.496313", "weighted_loss": 0.40749956638209606, "total_samples": 3026, "participating_nodes": [1], "weights_norm": 0.3902708257582241}
+{"round": 31, "timestamp": "2026-01-17T11:42:23.113495", "weighted_loss": 0.3898556053565713, "total_samples": 3061, "participating_nodes": [2], "weights_norm": 0.3988169037658824}
+{"round": 54, "timestamp": "2026-01-17T11:42:26.503224", "weighted_loss": 0.41058283525844497, "total_samples": 3144, "participating_nodes": [1], "weights_norm": 0.40242296989245013}
+{"round": 32, "timestamp": "2026-01-17T11:42:53.134761", "weighted_loss": 0.39162238985637227, "total_samples": 3181, "participating_nodes": [2], "weights_norm": 0.40942229468866637}
+{"round": 55, "timestamp": "2026-01-17T11:42:56.524088", "weighted_loss": 0.4010262366367273, "total_samples": 3263, "participating_nodes": [1], "weights_norm": 0.4126051220746257}
+{"round": 33, "timestamp": "2026-01-17T11:43:23.165138", "weighted_loss": 0.3951409901816271, "total_samples": 3299, "participating_nodes": [2], "weights_norm": 0.41782596090968455}
+{"round": 56, "timestamp": "2026-01-17T11:43:26.561315", "weighted_loss": 0.3907185146515998, "total_samples": 3381, "participating_nodes": [1], "weights_norm": 0.42161777198771067}
+{"round": 34, "timestamp": "2026-01-17T11:43:53.181461", "weighted_loss": 0.38376626735227315, "total_samples": 3417, "participating_nodes": [2], "weights_norm": 0.4273630612011134}
+{"round": 57, "timestamp": "2026-01-17T11:43:56.576565", "weighted_loss": 0.3779213390920278, "total_samples": 3499, "participating_nodes": [1], "weights_norm": 0.43048498429239723}
+{"round": 35, "timestamp": "2026-01-17T11:44:23.213342", "weighted_loss": 0.37544409962345576, "total_samples": 3535, "participating_nodes": [2], "weights_norm": 0.43910740909889034}
+{"round": 58, "timestamp": "2026-01-17T11:44:26.609308", "weighted_loss": 0.3860790485142783, "total_samples": 3617, "participating_nodes": [1], "weights_norm": 0.43857837172678577}
+{"round": 36, "timestamp": "2026-01-17T11:44:53.238405", "weighted_loss": 0.3763266101542418, "total_samples": 3653, "participating_nodes": [2], "weights_norm": 0.4460875624916855}
+{"round": 59, "timestamp": "2026-01-17T11:44:56.623423", "weighted_loss": 0.3705462170336205, "total_samples": 3735, "participating_nodes": [1], "weights_norm": 0.4473169751551221}
+{"round": 37, "timestamp": "2026-01-17T11:45:23.262557", "weighted_loss": 0.37647179929886104, "total_samples": 3771, "participating_nodes": [2], "weights_norm": 0.4534664418226284}
+{"round": 60, "timestamp": "2026-01-17T11:45:26.649137", "weighted_loss": 0.36130010523563527, "total_samples": 3853, "participating_nodes": [1], "weights_norm": 0.45686903990653155}
+{"round": 38, "timestamp": "2026-01-17T11:45:53.285488", "weighted_loss": 0.3569610994557801, "total_samples": 3889, "participating_nodes": [2], "weights_norm": 0.4632689048740691}
+{"round": 61, "timestamp": "2026-01-17T11:45:56.673180", "weighted_loss": 0.3580250629922402, "total_samples": 3971, "participating_nodes": [1], "weights_norm": 0.4650589626524069}
+{"round": 39, "timestamp": "2026-01-17T11:46:23.327155", "weighted_loss": 0.35325229429982397, "total_samples": 4007, "participating_nodes": [2], "weights_norm": 0.47039346018269834}
+{"round": 62, "timestamp": "2026-01-17T11:46:26.691767", "weighted_loss": 0.3447376437232967, "total_samples": 4089, "participating_nodes": [1], "weights_norm": 0.47464957446598594}
+{"round": 40, "timestamp": "2026-01-17T11:46:53.349250", "weighted_loss": 0.35264975786117236, "total_samples": 4127, "participating_nodes": [2], "weights_norm": 0.4799282584878056}
+{"round": 63, "timestamp": "2026-01-17T11:46:56.714596", "weighted_loss": 0.35045792313431595, "total_samples": 4208, "participating_nodes": [1], "weights_norm": 0.48365956297196017}
+{"round": 41, "timestamp": "2026-01-17T11:47:23.381573", "weighted_loss": 0.3518195686339379, "total_samples": 4245, "participating_nodes": [2], "weights_norm": 0.4913615891041643}
+{"round": 64, "timestamp": "2026-01-17T11:47:26.759361", "weighted_loss": 0.348853124131599, "total_samples": 4327, "participating_nodes": [1], "weights_norm": 0.4914871783232861}
+{"round": 42, "timestamp": "2026-01-17T11:47:53.410051", "weighted_loss": 0.3452987740646618, "total_samples": 4363, "participating_nodes": [2], "weights_norm": 0.49819596526379445}
+{"round": 65, "timestamp": "2026-01-17T11:47:56.784982", "weighted_loss": 0.3437057653583213, "total_samples": 4445, "participating_nodes": [1], "weights_norm": 0.4995800472968474}
+{"round": 43, "timestamp": "2026-01-17T11:48:23.411026", "weighted_loss": 0.33100016805212795, "total_samples": 4481, "participating_nodes": [2], "weights_norm": 0.505354444317283}
+{"round": 66, "timestamp": "2026-01-17T11:48:26.802795", "weighted_loss": 0.34447183640467044, "total_samples": 4563, "participating_nodes": [1], "weights_norm": 0.5082013351651482}
+{"round": 44, "timestamp": "2026-01-17T11:48:53.434027", "weighted_loss": 0.32255499236152896, "total_samples": 4619, "participating_nodes": [2], "weights_norm": 0.5147634791671964}
+{"round": 67, "timestamp": "2026-01-17T11:48:56.823642", "weighted_loss": 0.3225086069164931, "total_samples": 4681, "participating_nodes": [1], "weights_norm": 0.5164103604767699}
+{"round": 45, "timestamp": "2026-01-17T11:49:23.464443", "weighted_loss": 0.32654700168327155, "total_samples": 4717, "participating_nodes": [2], "weights_norm": 0.5219203882770653}
+{"round": 68, "timestamp": "2026-01-17T11:49:26.846908", "weighted_loss": 0.3268846697188076, "total_samples": 4799, "participating_nodes": [1], "weights_norm": 0.5245697519721197}
+{"round": 46, "timestamp": "2026-01-17T11:49:53.471651", "weighted_loss": 0.31814752677716235, "total_samples": 4835, "participating_nodes": [2], "weights_norm": 0.5303486802049643}
+{"round": 69, "timestamp": "2026-01-17T11:49:56.875520", "weighted_loss": 0.3243692436497453, "total_samples": 4917, "participating_nodes": [1], "weights_norm": 0.5317672093100293}
+{"round": 47, "timestamp": "2026-01-17T11:50:23.501173", "weighted_loss": 0.32872253686046404, "total_samples": 4955, "participating_nodes": [2], "weights_norm": 0.5357688795873486}
+{"round": 70, "timestamp": "2026-01-17T11:50:26.888428", "weighted_loss": 0.3159034308583184, "total_samples": 5035, "participating_nodes": [1], "weights_norm": 0.5410321696900967}
+{"round": 48, "timestamp": "2026-01-17T11:50:53.545878", "weighted_loss": 0.30588501275446145, "total_samples": 5093, "participating_nodes": [2], "weights_norm": 0.5483040773417688}
+{"round": 71, "timestamp": "2026-01-17T11:50:56.921285", "weighted_loss": 0.3173603109371889, "total_samples": 5155, "participating_nodes": [1], "weights_norm": 0.5480079124547957}
+{"round": 49, "timestamp": "2026-01-17T11:51:23.561969", "weighted_loss": 0.2996503835777806, "total_samples": 5211, "participating_nodes": [2], "weights_norm": 0.5557394767593277}
+{"round": 72, "timestamp": "2026-01-17T11:51:26.945663", "weighted_loss": 0.3027141305427315, "total_samples": 5273, "participating_nodes": [1], "weights_norm": 0.5574365355290232}
+{"round": 50, "timestamp": "2026-01-17T11:51:53.598677", "weighted_loss": 0.3118323770269097, "total_samples": 5329, "participating_nodes": [2], "weights_norm": 0.5671521980246406}
+{"round": 73, "timestamp": "2026-01-17T11:51:56.970107", "weighted_loss": 0.305687519423197, "total_samples": 5391, "participating_nodes": [1], "weights_norm": 0.5642223137451259}
+{"round": 51, "timestamp": "2026-01-17T11:52:23.619920", "weighted_loss": 0.2954250409538397, "total_samples": 5447, "participating_nodes": [2], "weights_norm": 0.5703630689664626}
+{"round": 74, "timestamp": "2026-01-17T11:52:26.996335", "weighted_loss": 0.2904180471718395, "total_samples": 5509, "participating_nodes": [1], "weights_norm": 0.5733575412853045}
+{"round": 52, "timestamp": "2026-01-17T11:52:53.705404", "weighted_loss": 0.28692883103664085, "total_samples": 5565, "participating_nodes": [2], "weights_norm": 0.5813544528116452}
+{"round": 75, "timestamp": "2026-01-17T11:52:57.020507", "weighted_loss": 0.3014407506874878, "total_samples": 5627, "participating_nodes": [1], "weights_norm": 0.5806882527073487}
+{"round": 53, "timestamp": "2026-01-17T11:53:23.730690", "weighted_loss": 0.29888849398879264, "total_samples": 5683, "participating_nodes": [2], "weights_norm": 0.5862863932313378}
+{"round": 76, "timestamp": "2026-01-17T11:53:27.035075", "weighted_loss": 0.2941191795618713, "total_samples": 5745, "participating_nodes": [1], "weights_norm": 0.5878620443952718}
+{"round": 54, "timestamp": "2026-01-17T11:53:53.754074", "weighted_loss": 0.2900216717048273, "total_samples": 5801, "participating_nodes": [2], "weights_norm": 0.5935775575233136}
+{"round": 77, "timestamp": "2026-01-17T11:53:57.050521", "weighted_loss": 0.2878240122874483, "total_samples": 5864, "participating_nodes": [1], "weights_norm": 0.5965187997005147}
+{"round": 55, "timestamp": "2026-01-17T11:54:23.774529", "weighted_loss": 0.2856199932491137, "total_samples": 5920, "participating_nodes": [2], "weights_norm": 0.602189738549262}
+{"round": 78, "timestamp": "2026-01-17T11:54:27.067375", "weighted_loss": 0.29772743147870073, "total_samples": 5983, "participating_nodes": [1], "weights_norm": 0.6041416741502521}
+{"round": 56, "timestamp": "2026-01-17T11:54:53.798433", "weighted_loss": 0.2805067316594042, "total_samples": 6039, "participating_nodes": [2], "weights_norm": 0.6104206267817448}
+{"round": 79, "timestamp": "2026-01-17T11:54:57.084492", "weighted_loss": 0.27398599414518676, "total_samples": 6101, "participating_nodes": [1], "weights_norm": 0.6129971339394024}
+{"round": 57, "timestamp": "2026-01-17T11:55:23.829697", "weighted_loss": 0.2870730635891695, "total_samples": 6157, "participating_nodes": [2], "weights_norm": 0.6198919817336797}
+{"round": 80, "timestamp": "2026-01-17T11:55:27.110998", "weighted_loss": 0.2730993003528058, "total_samples": 6219, "participating_nodes": [1], "weights_norm": 0.6197941678392577}
+{"round": 58, "timestamp": "2026-01-17T11:55:53.852075", "weighted_loss": 0.2818505251240747, "total_samples": 6275, "participating_nodes": [2], "weights_norm": 0.6255831785696075}
+{"round": 81, "timestamp": "2026-01-17T11:55:57.129510", "weighted_loss": 0.2791189498519176, "total_samples": 6337, "participating_nodes": [1], "weights_norm": 0.6249973302796678}
+{"round": 59, "timestamp": "2026-01-17T11:56:23.875826", "weighted_loss": 0.27554711613002525, "total_samples": 6393, "participating_nodes": [2], "weights_norm": 0.6297749772926523}
+{"round": 82, "timestamp": "2026-01-17T11:56:27.163428", "weighted_loss": 0.28101398147353956, "total_samples": 6455, "participating_nodes": [1], "weights_norm": 0.6322202673106373}
+{"round": 60, "timestamp": "2026-01-17T11:56:53.897715", "weighted_loss": 0.27681238521902385, "total_samples": 6511, "participating_nodes": [2], "weights_norm": 0.6368986287377301}
+{"round": 83, "timestamp": "2026-01-17T11:56:57.185604", "weighted_loss": 0.25759620799294514, "total_samples": 6573, "participating_nodes": [1], "weights_norm": 0.6401199547239189}
+{"round": 61, "timestamp": "2026-01-17T11:57:23.921510", "weighted_loss": 0.25614205444691085, "total_samples": 6629, "participating_nodes": [2], "weights_norm": 0.6469011615126833}
+{"round": 84, "timestamp": "2026-01-17T11:57:27.211576", "weighted_loss": 0.26731403436666856, "total_samples": 6692, "participating_nodes": [1], "weights_norm": 0.6474037402898112}
+{"round": 62, "timestamp": "2026-01-17T11:57:53.945237", "weighted_loss": 0.25922022723370214, "total_samples": 6749, "participating_nodes": [2], "weights_norm": 0.6542439354263495}
+{"round": 85, "timestamp": "2026-01-17T11:57:57.233809", "weighted_loss": 0.26331276573014806, "total_samples": 6811, "participating_nodes": [1], "weights_norm": 0.6546280368448781}
+{"round": 63, "timestamp": "2026-01-17T11:58:23.967033", "weighted_loss": 0.2631346641141123, "total_samples": 6867, "participating_nodes": [2], "weights_norm": 0.6606327453233072}
+{"round": 86, "timestamp": "2026-01-17T11:58:27.255231", "weighted_loss": 0.26504189355455865, "total_samples": 6929, "participating_nodes": [1], "weights_norm": 0.6598064889379129}
+{"round": 64, "timestamp": "2026-01-17T11:58:53.985277", "weighted_loss": 0.2556363082746905, "total_samples": 6985, "participating_nodes": [2], "weights_norm": 0.6656840623518343}
+{"round": 87, "timestamp": "2026-01-17T11:58:57.298030", "weighted_loss": 0.25480430858396186, "total_samples": 7047, "participating_nodes": [1], "weights_norm": 0.6641897803703337}
+{"round": 65, "timestamp": "2026-01-17T11:59:24.005629", "weighted_loss": 0.2572804794792232, "total_samples": 7103, "participating_nodes": [2], "weights_norm": 0.6689414234859178}
+{"round": 88, "timestamp": "2026-01-17T11:59:27.310110", "weighted_loss": 0.2538384552906213, "total_samples": 7165, "participating_nodes": [1], "weights_norm": 0.6727506817277635}
+{"round": 66, "timestamp": "2026-01-17T11:59:54.026847", "weighted_loss": 0.2387539033918923, "total_samples": 7221, "participating_nodes": [2], "weights_norm": 0.6797258320878209}
+{"round": 89, "timestamp": "2026-01-17T11:59:57.337809", "weighted_loss": 0.24709048567073238, "total_samples": 7283, "participating_nodes": [1], "weights_norm": 0.6795931520869216}
+{"round": 67, "timestamp": "2026-01-17T12:00:24.054580", "weighted_loss": 0.24521569410928046, "total_samples": 7339, "participating_nodes": [2], "weights_norm": 0.6845047975998415}
+{"round": 90, "timestamp": "2026-01-17T12:00:27.368321", "weighted_loss": 0.2514095634234923, "total_samples": 7402, "participating_nodes": [1], "weights_norm": 0.686203359271464}
+{"round": 68, "timestamp": "2026-01-17T12:00:54.094838", "weighted_loss": 0.24242059364772714, "total_samples": 7457, "participating_nodes": [2], "weights_norm": 0.6909530404297827}
+{"round": 91, "timestamp": "2026-01-17T12:00:57.395942", "weighted_loss": 0.25188874061024513, "total_samples": 7519, "participating_nodes": [1], "weights_norm": 0.6928650531395746}
+{"round": 69, "timestamp": "2026-01-17T12:01:24.133908", "weighted_loss": 0.247197700134218, "total_samples": 7575, "participating_nodes": [2], "weights_norm": 0.6989825809098305}
+{"round": 92, "timestamp": "2026-01-17T12:01:27.425531", "weighted_loss": 0.23012193056293556, "total_samples": 7637, "participating_nodes": [1], "weights_norm": 0.700292410040332}
+{"round": 70, "timestamp": "2026-01-17T12:01:54.162124", "weighted_loss": 0.23222971809551876, "total_samples": 7693, "participating_nodes": [2], "weights_norm": 0.70629021184392}
+{"round": 93, "timestamp": "2026-01-17T12:01:57.447160", "weighted_loss": 0.23563881953713334, "total_samples": 7755, "participating_nodes": [1], "weights_norm": 0.7077350805173737}
+{"round": 71, "timestamp": "2026-01-17T12:02:24.189446", "weighted_loss": 0.23529750102192634, "total_samples": 7810, "participating_nodes": [2], "weights_norm": 0.7130230750288757}
+{"round": 94, "timestamp": "2026-01-17T12:02:27.480734", "weighted_loss": 0.24599702007872146, "total_samples": 7873, "participating_nodes": [1], "weights_norm": 0.7140977296650904}
+{"round": 72, "timestamp": "2026-01-17T12:02:54.207735", "weighted_loss": 0.22746767467238774, "total_samples": 7928, "participating_nodes": [2], "weights_norm": 0.7188425900784552}
+{"round": 95, "timestamp": "2026-01-17T12:02:57.503672", "weighted_loss": 0.2414900658148021, "total_samples": 7990, "participating_nodes": [1], "weights_norm": 0.7194769920988459}
+{"round": 73, "timestamp": "2026-01-17T12:03:24.243154", "weighted_loss": 0.23300581937964687, "total_samples": 8045, "participating_nodes": [2], "weights_norm": 0.7238277892916201}
+{"round": 96, "timestamp": "2026-01-17T12:03:27.531713", "weighted_loss": 0.227834476523862, "total_samples": 8107, "participating_nodes": [1], "weights_norm": 0.7265901561345103}
+{"round": 74, "timestamp": "2026-01-17T12:03:54.253847", "weighted_loss": 0.21853351399780147, "total_samples": 8163, "participating_nodes": [2], "weights_norm": 0.730926573938365}
+{"round": 97, "timestamp": "2026-01-17T12:03:57.566175", "weighted_loss": 0.21942199475137483, "total_samples": 8225, "participating_nodes": [1], "weights_norm": 0.7323370322083148}
+{"round": 75, "timestamp": "2026-01-17T12:04:24.286554", "weighted_loss": 0.2245722889470403, "total_samples": 8281, "participating_nodes": [2], "weights_norm": 0.7359606715806909}
+{"round": 98, "timestamp": "2026-01-17T12:04:27.589387", "weighted_loss": 0.23086030351465672, "total_samples": 8343, "participating_nodes": [1], "weights_norm": 0.7374284069144816}
+{"round": 76, "timestamp": "2026-01-17T12:04:54.330199", "weighted_loss": 0.22903552372813024, "total_samples": 8399, "participating_nodes": [2], "weights_norm": 0.743380833814628}
+{"round": 99, "timestamp": "2026-01-17T12:04:57.628398", "weighted_loss": 0.22553602207737264, "total_samples": 8461, "participating_nodes": [1], "weights_norm": 0.7430204067448466}
+{"round": 77, "timestamp": "2026-01-17T12:05:24.351829", "weighted_loss": 0.22711269431848635, "total_samples": 8515, "participating_nodes": [2], "weights_norm": 0.7467883495024918}
+{"round": 100, "timestamp": "2026-01-17T12:05:27.663319", "weighted_loss": 0.22454794532675978, "total_samples": 8578, "participating_nodes": [1], "weights_norm": 0.7478140093882398}
+{"round": 78, "timestamp": "2026-01-17T12:05:54.389714", "weighted_loss": 0.21242856049690362, "total_samples": 8633, "participating_nodes": [2], "weights_norm": 0.7526798050444203}
+{"round": 101, "timestamp": "2026-01-17T12:05:57.705588", "weighted_loss": 0.22365588763749047, "total_samples": 8695, "participating_nodes": [1], "weights_norm": 0.7543276198244622}
+{"round": 79, "timestamp": "2026-01-17T12:06:24.409136", "weighted_loss": 0.220829291726551, "total_samples": 8751, "participating_nodes": [2], "weights_norm": 0.7602024371619}
+{"round": 102, "timestamp": "2026-01-17T12:06:27.730264", "weighted_loss": 0.2197535008415933, "total_samples": 8813, "participating_nodes": [1], "weights_norm": 0.7607578678354788}
+{"round": 80, "timestamp": "2026-01-17T12:06:54.425260", "weighted_loss": 0.22152483678768092, "total_samples": 8869, "participating_nodes": [2], "weights_norm": 0.766351653519899}
+{"round": 103, "timestamp": "2026-01-17T12:06:57.753991", "weighted_loss": 0.22215770025525364, "total_samples": 8931, "participating_nodes": [1], "weights_norm": 0.7669158144471088}
+{"round": 81, "timestamp": "2026-01-17T12:07:24.444131", "weighted_loss": 0.21776740373118558, "total_samples": 8986, "participating_nodes": [2], "weights_norm": 0.7709524851705866}
+{"round": 104, "timestamp": "2026-01-17T12:07:27.773797", "weighted_loss": 0.22191067118502977, "total_samples": 9049, "participating_nodes": [1], "weights_norm": 0.7730590567083261}
+{"round": 82, "timestamp": "2026-01-17T12:07:54.483255", "weighted_loss": 0.2143506700135226, "total_samples": 9103, "participating_nodes": [2], "weights_norm": 0.7767545428571243}
+{"round": 105, "timestamp": "2026-01-17T12:07:57.803569", "weighted_loss": 0.21603333085416984, "total_samples": 9166, "participating_nodes": [1], "weights_norm": 0.7799467529230608}
+{"round": 83, "timestamp": "2026-01-17T12:08:24.507487", "weighted_loss": 0.2061097684146011, "total_samples": 9221, "participating_nodes": [2], "weights_norm": 0.7856881634175553}
+{"round": 106, "timestamp": "2026-01-17T12:08:27.824416", "weighted_loss": 0.19731392553718335, "total_samples": 9283, "participating_nodes": [1], "weights_norm": 0.7840100021940952}
+{"round": 84, "timestamp": "2026-01-17T12:08:54.527887", "weighted_loss": 0.21290274852170854, "total_samples": 9339, "participating_nodes": [2], "weights_norm": 0.7881047104333105}
+{"round": 107, "timestamp": "2026-01-17T12:08:57.861031", "weighted_loss": 0.20695662122152955, "total_samples": 9401, "participating_nodes": [1], "weights_norm": 0.7896961513480316}
+{"round": 85, "timestamp": "2026-01-17T12:09:24.563656", "weighted_loss": 0.20669213566245764, "total_samples": 9457, "participating_nodes": [2], "weights_norm": 0.7938865047887964}
+{"round": 108, "timestamp": "2026-01-17T12:09:27.876499", "weighted_loss": 0.20148091982753585, "total_samples": 9519, "participating_nodes": [1], "weights_norm": 0.7942249344442266}
+{"round": 86, "timestamp": "2026-01-17T12:09:54.596657", "weighted_loss": 0.21033604462787509, "total_samples": 9575, "participating_nodes": [2], "weights_norm": 0.7996805207312769}
+{"round": 109, "timestamp": "2026-01-17T12:09:57.934333", "weighted_loss": 0.20924847008105918, "total_samples": 9636, "participating_nodes": [1], "weights_norm": 0.7996704677944122}
+{"round": 87, "timestamp": "2026-01-17T12:10:24.630920", "weighted_loss": 0.19079600218837134, "total_samples": 9691, "participating_nodes": [2], "weights_norm": 0.8048660508180622}
+{"round": 110, "timestamp": "2026-01-17T12:10:27.955027", "weighted_loss": 0.20629500256376807, "total_samples": 9754, "participating_nodes": [1], "weights_norm": 0.8051364358874347}
+{"round": 88, "timestamp": "2026-01-17T12:10:54.661031", "weighted_loss": 0.2002951972481147, "total_samples": 9809, "participating_nodes": [2], "weights_norm": 0.8092678702557798}
+{"round": 111, "timestamp": "2026-01-17T12:10:57.979051", "weighted_loss": 0.20516440843083228, "total_samples": 9871, "participating_nodes": [1], "weights_norm": 0.8087560414716135}
+{"round": 89, "timestamp": "2026-01-17T12:11:24.687882", "weighted_loss": 0.19488963966022255, "total_samples": 9927, "participating_nodes": [2], "weights_norm": 0.8135494706050848}
+{"round": 112, "timestamp": "2026-01-17T12:11:28.014571", "weighted_loss": 0.19242328910124762, "total_samples": 9989, "participating_nodes": [1], "weights_norm": 0.8149864076430484}
+{"round": 90, "timestamp": "2026-01-17T12:11:54.717759", "weighted_loss": 0.1887770916983341, "total_samples": 10045, "participating_nodes": [2], "weights_norm": 0.8184959574132771}
+{"round": 113, "timestamp": "2026-01-17T12:11:58.044575", "weighted_loss": 0.20254234430331558, "total_samples": 10107, "participating_nodes": [1], "weights_norm": 0.820224398296452}
+{"round": 91, "timestamp": "2026-01-17T12:12:24.749136", "weighted_loss": 0.1963760092099513, "total_samples": 10163, "participating_nodes": [2], "weights_norm": 0.8252363059542849}
+{"round": 114, "timestamp": "2026-01-17T12:12:28.074532", "weighted_loss": 0.20412643021486895, "total_samples": 10225, "participating_nodes": [1], "weights_norm": 0.826603541617259}
+{"round": 92, "timestamp": "2026-01-17T12:12:55.709967", "weighted_loss": 0.19717135570294703, "total_samples": 10281, "participating_nodes": [2], "weights_norm": 0.8310564500507996}
+{"round": 115, "timestamp": "2026-01-17T12:12:58.268649", "weighted_loss": 0.18996700388090576, "total_samples": 11799, "participating_nodes": [1], "weights_norm": 0.8310564500507996}
+{"round": 93, "timestamp": "2026-01-17T12:13:25.747719", "weighted_loss": 0.1892582656314313, "total_samples": 10398, "participating_nodes": [2], "weights_norm": 0.8349484018944375}
+{"round": 116, "timestamp": "2026-01-17T12:13:28.214221", "weighted_loss": 0.1956057211691729, "total_samples": 11917, "participating_nodes": [1], "weights_norm": 0.8349484018944375}
+{"round": 94, "timestamp": "2026-01-17T12:13:55.775252", "weighted_loss": 0.18827528208601396, "total_samples": 10515, "participating_nodes": [2], "weights_norm": 0.8388330299419267}
+{"round": 117, "timestamp": "2026-01-17T12:13:58.256468", "weighted_loss": 0.18984541147752976, "total_samples": 12035, "participating_nodes": [1], "weights_norm": 0.8388330299419267}
+{"round": 95, "timestamp": "2026-01-17T12:14:25.802587", "weighted_loss": 0.1818804304822007, "total_samples": 10633, "participating_nodes": [2], "weights_norm": 0.8434386698913782}
+{"round": 118, "timestamp": "2026-01-17T12:14:28.294017", "weighted_loss": 0.19454785769875343, "total_samples": 12152, "participating_nodes": [1], "weights_norm": 0.8434386698913782}
+{"round": 96, "timestamp": "2026-01-17T12:14:55.839644", "weighted_loss": 0.18571878802073913, "total_samples": 10751, "participating_nodes": [2], "weights_norm": 0.8484705832167497}
+{"round": 119, "timestamp": "2026-01-17T12:14:58.328219", "weighted_loss": 0.1881786877158185, "total_samples": 12269, "participating_nodes": [1], "weights_norm": 0.8484705832167497}
+{"round": 97, "timestamp": "2026-01-17T12:15:25.924674", "weighted_loss": 0.18538579952753398, "total_samples": 10865, "participating_nodes": [2], "weights_norm": 0.8540289337630268}
+{"round": 120, "timestamp": "2026-01-17T12:15:28.427785", "weighted_loss": 0.19105953677730173, "total_samples": 12385, "participating_nodes": [1], "weights_norm": 0.8540289337630268}
+{"round": 98, "timestamp": "2026-01-17T12:15:55.912464", "weighted_loss": 0.18284803147274598, "total_samples": 10983, "participating_nodes": [2], "weights_norm": 0.8573304096044534}
+{"round": 121, "timestamp": "2026-01-17T12:15:58.450978", "weighted_loss": 0.17149039623136592, "total_samples": 12501, "participating_nodes": [1], "weights_norm": 0.8583542768102834}
+{"round": 99, "timestamp": "2026-01-17T12:16:25.936647", "weighted_loss": 0.19218229606461257, "total_samples": 11099, "participating_nodes": [2], "weights_norm": 0.8625105771087761}
+{"round": 122, "timestamp": "2026-01-17T12:16:28.486833", "weighted_loss": 0.18909959470064824, "total_samples": 12619, "participating_nodes": [1], "weights_norm": 0.8625105771087761}
+{"round": 100, "timestamp": "2026-01-17T12:16:55.967607", "weighted_loss": 0.17714041420901733, "total_samples": 11217, "participating_nodes": [2], "weights_norm": 0.866735751883992}
+{"round": 123, "timestamp": "2026-01-17T12:16:58.527851", "weighted_loss": 0.18130965767291451, "total_samples": 12737, "participating_nodes": [1], "weights_norm": 0.866735751883992}
+{"round": 101, "timestamp": "2026-01-17T12:17:26.011672", "weighted_loss": 0.17969631158304095, "total_samples": 11335, "participating_nodes": [2], "weights_norm": 0.8709719498553046}
+{"round": 124, "timestamp": "2026-01-17T12:17:28.551002", "weighted_loss": 0.18655487984728797, "total_samples": 12855, "participating_nodes": [1], "weights_norm": 0.8709719498553046}
+{"round": 102, "timestamp": "2026-01-17T12:17:56.044792", "weighted_loss": 0.15866755494044377, "total_samples": 11453, "participating_nodes": [2], "weights_norm": 0.8751341382070292}
+{"round": 125, "timestamp": "2026-01-17T12:17:58.575614", "weighted_loss": 0.17701029367862803, "total_samples": 12971, "participating_nodes": [1], "weights_norm": 0.8751341382070292}
+{"round": 103, "timestamp": "2026-01-17T12:18:26.072412", "weighted_loss": 0.18175838799298238, "total_samples": 11569, "participating_nodes": [2], "weights_norm": 0.8790491126268569}
+{"round": 126, "timestamp": "2026-01-17T12:18:28.602060", "weighted_loss": 0.18514204803508097, "total_samples": 13089, "participating_nodes": [1], "weights_norm": 0.8790491126268569}
+{"round": 104, "timestamp": "2026-01-17T12:18:56.106191", "weighted_loss": 0.17258673688464984, "total_samples": 11687, "participating_nodes": [2], "weights_norm": 0.8838236302641697}
+{"round": 127, "timestamp": "2026-01-17T12:18:58.622990", "weighted_loss": 0.17966196538560597, "total_samples": 13207, "participating_nodes": [1], "weights_norm": 0.8838236302641697}
+{"round": 105, "timestamp": "2026-01-17T12:19:26.133475", "weighted_loss": 0.16327180408915246, "total_samples": 11805, "participating_nodes": [2], "weights_norm": 0.8885365444229928}
+{"round": 128, "timestamp": "2026-01-17T12:19:28.651723", "weighted_loss": 0.17983752130943353, "total_samples": 13325, "participating_nodes": [1], "weights_norm": 0.8885365444229928}
+{"round": 106, "timestamp": "2026-01-17T12:19:56.275088", "weighted_loss": 0.18010877248139212, "total_samples": 11922, "participating_nodes": [2], "weights_norm": 0.8919192883216153}
+{"round": 129, "timestamp": "2026-01-17T12:19:58.687773", "weighted_loss": 0.15971506263709573, "total_samples": 13441, "participating_nodes": [1], "weights_norm": 0.8919192883216153}
+{"round": 107, "timestamp": "2026-01-17T12:20:27.208449", "weighted_loss": 0.16611953265103777, "total_samples": 12039, "participating_nodes": [2], "weights_norm": 0.8954547365000877}
+{"round": 130, "timestamp": "2026-01-17T12:20:28.729396", "weighted_loss": 0.1720310993956369, "total_samples": 13559, "participating_nodes": [1], "weights_norm": 0.8954547365000877}
+{"round": 108, "timestamp": "2026-01-17T12:20:57.241647", "weighted_loss": 0.16675747826241866, "total_samples": 12157, "participating_nodes": [2], "weights_norm": 0.9007488857796501}
+{"round": 131, "timestamp": "2026-01-17T12:20:58.741836", "weighted_loss": 0.18098989147117184, "total_samples": 13677, "participating_nodes": [1], "weights_norm": 0.9007488857796501}
+{"round": 109, "timestamp": "2026-01-17T12:21:27.273335", "weighted_loss": 0.17120723699924328, "total_samples": 12275, "participating_nodes": [2], "weights_norm": 0.904828664103775}
+{"round": 132, "timestamp": "2026-01-17T12:21:28.772927", "weighted_loss": 0.1715363340808746, "total_samples": 13795, "participating_nodes": [1], "weights_norm": 0.904828664103775}
+{"round": 110, "timestamp": "2026-01-17T12:21:57.313526", "weighted_loss": 0.1627894718776992, "total_samples": 12392, "participating_nodes": [2], "weights_norm": 0.908668500490345}
+{"round": 133, "timestamp": "2026-01-17T12:21:58.808951", "weighted_loss": 0.17124915385248501, "total_samples": 13911, "participating_nodes": [1], "weights_norm": 0.908668500490345}
+{"round": 111, "timestamp": "2026-01-17T12:22:27.351465", "weighted_loss": 0.1671434343030905, "total_samples": 12509, "participating_nodes": [2], "weights_norm": 0.9117094549292262}
+{"round": 134, "timestamp": "2026-01-17T12:22:28.831493", "weighted_loss": 0.16612442874483022, "total_samples": 14029, "participating_nodes": [1], "weights_norm": 0.9117094549292262}
+{"round": 112, "timestamp": "2026-01-17T12:22:57.388706", "weighted_loss": 0.17367744845799232, "total_samples": 12627, "participating_nodes": [2], "weights_norm": 0.9155572024648141}
+{"round": 135, "timestamp": "2026-01-17T12:22:58.858815", "weighted_loss": 0.16208652413337818, "total_samples": 14147, "participating_nodes": [1], "weights_norm": 0.9155572024648141}
+{"round": 113, "timestamp": "2026-01-17T12:23:27.406032", "weighted_loss": 0.17011006936005846, "total_samples": 12745, "participating_nodes": [2], "weights_norm": 0.9193041421405722}
+{"round": 136, "timestamp": "2026-01-17T12:23:28.894622", "weighted_loss": 0.1623448281279129, "total_samples": 14265, "participating_nodes": [1], "weights_norm": 0.9193041421405722}
+{"round": 114, "timestamp": "2026-01-17T12:23:57.452552", "weighted_loss": 0.14445689773785195, "total_samples": 12862, "participating_nodes": [2], "weights_norm": 0.9234536053998251}
+{"round": 137, "timestamp": "2026-01-17T12:23:58.920437", "weighted_loss": 0.1590267440794143, "total_samples": 14381, "participating_nodes": [1], "weights_norm": 0.9234536053998251}
+{"round": 115, "timestamp": "2026-01-17T12:39:39.310871", "weighted_loss": 0.15829481776401125, "total_samples": 12901, "participating_nodes": [2], "weights_norm": 0.9242378110734105}
+{"round": 138, "timestamp": "2026-01-17T12:39:39.323444", "weighted_loss": 0.15457465874788875, "total_samples": 12963, "participating_nodes": [1], "weights_norm": 0.9361475795551015}
+{"round": 139, "timestamp": "2026-01-17T12:40:07.839857", "weighted_loss": 0.157186911292656, "total_samples": 13074, "participating_nodes": [1], "weights_norm": 0.9403064004399649}
+{"round": 116, "timestamp": "2026-01-17T12:40:08.101207", "weighted_loss": 0.13186424363268262, "total_samples": 14471, "participating_nodes": [2], "weights_norm": 1.0409388800662158}
+{"round": 117, "timestamp": "2026-01-17T12:56:05.189532", "weighted_loss": 0.13415625477005316, "total_samples": 13089, "participating_nodes": [2], "weights_norm": 1.0427032144325459}
+{"round": 140, "timestamp": "2026-01-17T12:56:05.244110", "weighted_loss": 0.1619000069210118, "total_samples": 13152, "participating_nodes": [1], "weights_norm": 0.942552346991833}
+{"round": 141, "timestamp": "2026-01-17T13:11:18.234072", "weighted_loss": 0.1478358649210121, "total_samples": 13196, "participating_nodes": [1], "weights_norm": 0.9455104461634383}
+{"round": 118, "timestamp": "2026-01-17T13:11:18.251796", "weighted_loss": 0.14029460018125275, "total_samples": 14545, "participating_nodes": [2], "weights_norm": 1.043268526410153}
+{"round": 119, "timestamp": "2026-01-17T13:27:09.221912", "weighted_loss": 0.15537786716344296, "total_samples": 13112, "participating_nodes": [2], "weights_norm": 0.9436355486102207}
+{"round": 142, "timestamp": "2026-01-17T13:29:28.589495", "weighted_loss": 0.1494199784166456, "total_samples": 14632, "participating_nodes": [1], "weights_norm": 1.0445458015776907}
+{"round": 120, "timestamp": "2026-01-17T13:29:28.598307", "weighted_loss": 0.16112722284508704, "total_samples": 13154, "participating_nodes": [2], "weights_norm": 0.9442149834569992}
+{"round": 143, "timestamp": "2026-01-17T13:29:59.262309", "weighted_loss": 0.15704580834725135, "total_samples": 14745, "participating_nodes": [1], "weights_norm": 0.9489123026445451}
+{"round": 121, "timestamp": "2026-01-17T13:29:59.280358", "weighted_loss": 0.15850349888361598, "total_samples": 13246, "participating_nodes": [2], "weights_norm": 0.948240991474653}
+{"round": 144, "timestamp": "2026-01-17T13:30:29.211249", "weighted_loss": 0.14641645474826986, "total_samples": 14863, "participating_nodes": [1], "weights_norm": 0.9514316286180626}
+{"round": 122, "timestamp": "2026-01-17T13:30:29.321204", "weighted_loss": 0.15690979569662783, "total_samples": 13364, "participating_nodes": [2], "weights_norm": 0.951355067532297}
+{"round": 145, "timestamp": "2026-01-17T13:30:59.243220", "weighted_loss": 0.1588125672411985, "total_samples": 14981, "participating_nodes": [1], "weights_norm": 0.9544122183115507}
+{"round": 123, "timestamp": "2026-01-17T13:30:59.354642", "weighted_loss": 0.1496273339728742, "total_samples": 13482, "participating_nodes": [2], "weights_norm": 0.9551260836780567}
+{"round": 146, "timestamp": "2026-01-17T13:31:29.279361", "weighted_loss": 0.15137255263632776, "total_samples": 13680, "participating_nodes": [1], "weights_norm": 0.9633443499357526}
+{"round": 124, "timestamp": "2026-01-17T13:31:29.375418", "weighted_loss": 0.14962293437566873, "total_samples": 13600, "participating_nodes": [2], "weights_norm": 0.9585237781489557}
+{"round": 147, "timestamp": "2026-01-17T13:31:59.313160", "weighted_loss": 0.15302575787115222, "total_samples": 13799, "participating_nodes": [1], "weights_norm": 0.9677024055495724}
+{"round": 125, "timestamp": "2026-01-17T13:31:59.406038", "weighted_loss": 0.14388985144177766, "total_samples": 13718, "participating_nodes": [2], "weights_norm": 0.9616560433679328}
+{"round": 148, "timestamp": "2026-01-17T13:32:29.332276", "weighted_loss": 0.1611424324589154, "total_samples": 13915, "participating_nodes": [1], "weights_norm": 0.9709407576237321}
+{"round": 126, "timestamp": "2026-01-17T13:32:29.428224", "weighted_loss": 0.14748243129718494, "total_samples": 13834, "participating_nodes": [2], "weights_norm": 0.9648277110053938}
+{"round": 149, "timestamp": "2026-01-17T13:32:59.357204", "weighted_loss": 0.1363871045268449, "total_samples": 14033, "participating_nodes": [1], "weights_norm": 0.975170196760105}
+{"round": 127, "timestamp": "2026-01-17T13:32:59.455401", "weighted_loss": 0.15206636647885333, "total_samples": 13952, "participating_nodes": [2], "weights_norm": 0.9678200505906398}
+{"round": 150, "timestamp": "2026-01-17T13:33:29.374007", "weighted_loss": 0.14296331171646595, "total_samples": 14151, "participating_nodes": [1], "weights_norm": 0.9790116087914434}
+{"round": 128, "timestamp": "2026-01-17T13:33:29.469438", "weighted_loss": 0.14521133762390342, "total_samples": 14090, "participating_nodes": [2], "weights_norm": 0.9727551280651839}
+{"round": 151, "timestamp": "2026-01-17T13:33:59.391562", "weighted_loss": 0.14866404621115187, "total_samples": 14269, "participating_nodes": [1], "weights_norm": 0.9826482708984376}
+{"round": 129, "timestamp": "2026-01-17T13:33:59.490416", "weighted_loss": 0.14737716108187904, "total_samples": 14188, "participating_nodes": [2], "weights_norm": 0.9763486351408749}
+{"round": 152, "timestamp": "2026-01-17T13:34:29.750461", "weighted_loss": 0.13381247949656988, "total_samples": 15801, "participating_nodes": [1], "weights_norm": 0.9787993737816687}
+{"round": 153, "timestamp": "2026-01-17T13:35:00.425993", "weighted_loss": 0.14604558896910994, "total_samples": 31659, "participating_nodes": [2, 1], "weights_norm": 0.982129868387983}
+{"round": 154, "timestamp": "2026-01-17T13:35:30.456632", "weighted_loss": 0.14259491930076465, "total_samples": 31777, "participating_nodes": [1, 2], "weights_norm": 0.9852291496581862}
+{"round": 155, "timestamp": "2026-01-17T13:36:00.469079", "weighted_loss": 0.1351493595824051, "total_samples": 31895, "participating_nodes": [2, 1], "weights_norm": 0.9882078101462064}
+{"round": 156, "timestamp": "2026-01-17T13:36:30.493356", "weighted_loss": 0.13749934552048687, "total_samples": 32013, "participating_nodes": [2, 1], "weights_norm": 0.9909028346338609}
+{"round": 157, "timestamp": "2026-01-17T13:37:00.516327", "weighted_loss": 0.1452001302134011, "total_samples": 32131, "participating_nodes": [2, 1], "weights_norm": 0.993439072009042}
+{"round": 158, "timestamp": "2026-01-17T13:37:30.534712", "weighted_loss": 0.1429018021521744, "total_samples": 32251, "participating_nodes": [1, 2], "weights_norm": 0.9966576867509692}
+{"round": 159, "timestamp": "2026-01-17T13:38:00.549637", "weighted_loss": 0.1392863130305314, "total_samples": 32369, "participating_nodes": [1, 2], "weights_norm": 0.9995644697425843}
+{"round": 160, "timestamp": "2026-01-17T13:38:30.566838", "weighted_loss": 0.1242762167147198, "total_samples": 32487, "participating_nodes": [1, 2], "weights_norm": 1.002361742267669}
+{"round": 161, "timestamp": "2026-01-17T13:39:00.637886", "weighted_loss": 0.13629976017695486, "total_samples": 32605, "participating_nodes": [2, 1], "weights_norm": 1.005820727191861}
+{"round": 162, "timestamp": "2026-01-17T13:39:30.666602", "weighted_loss": 0.1274211618430746, "total_samples": 32723, "participating_nodes": [2, 1], "weights_norm": 1.0087234231593345}
+{"round": 163, "timestamp": "2026-01-17T13:40:00.683078", "weighted_loss": 0.13626089356302762, "total_samples": 32802, "participating_nodes": [2, 1], "weights_norm": 1.0102493491061244}
+{"round": 164, "timestamp": "2026-01-17T13:40:30.708481", "weighted_loss": 0.13419152461860034, "total_samples": 16511, "participating_nodes": [1], "weights_norm": 1.013564079965042}
